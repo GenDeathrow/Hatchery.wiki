@@ -30,7 +30,7 @@ modified to increase it or speed.
 
 ***
 
-## Configs
+### Configs
 1. "Breed gives Eggs" {true,false} Replaces Default Mating, Gives an egg that must be hatched to get baby
 
 
