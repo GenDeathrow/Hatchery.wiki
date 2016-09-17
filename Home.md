@@ -2,11 +2,28 @@
 Hatchery adds new meaning to chicken farming in Minecraft.  Hatchery adds in new Blocks, AI, and Items to aid payers in farming your own chickens.
 
 
-## Blocks
+## Blocks & Items
 
-![](http://imgur.com/KtQmlku)
 ### Egg Nest
- Egg Nest are used to hatch eggs from chickens. Currently its a 100% chance to spawn chicken. But to add more realism there will be a survival chance that can be modified to increase it or speed.
+![](http://i.imgur.com/KtQmlku.png)
+*  Egg Nest are used to hatch eggs dropped from chickens. 
+*  Currently its a 100% chance to spawn chicken. But to add more realism there will be a survival chance that can be modified to increase it or speed. 
+![](http://i.imgur.com/cS6kaQT.png)
+* Adding a redstone lamp acts as a heat lamp above the eggs. It will currently increase the speed of the egg hatching
+
+### Nesting Pen
+![](http://i.imgur.com/h3GJk09.png)
+* Currently not used in game.. only a model. 
+* Nesting pen will hold chickens that can hold inventory of drops
+
+### Hatchery Egg
+* Hatchery eggs are dropped from chickens when they are mated. No longer will mating give you an instance chicken.
+* Option in config
+
+## Configs
+1. "Breed gives Eggs" {true,false} Replaces Default Mating, Gives an egg that must be hatched to get baby
+
+
 
  
  
