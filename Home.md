@@ -37,7 +37,8 @@ modified to increase it or speed.
 * Lets you grab passive mobs to move them to a new area.
 
 ### Configs
-1. "Breed gives Eggs" {true,false} Replaces Default Mating, Gives an egg that must be hatched to get baby
+1. "Breeding gives Eggs" {true,false} Replaces Default Mating, Gives an egg that must be hatched to get baby
+2.  "Can Throw Eggs" {true,false} Can turn off vanilla mechanic of throwing eggs to hatch chickens.
 
 
 
