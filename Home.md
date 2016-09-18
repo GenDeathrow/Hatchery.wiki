@@ -32,6 +32,10 @@ modified to increase it or speed.
 
 ***
 
+
+### Catching Net
+* Lets you grab passive mobs to move them to a new area.
+
 ### Configs
 1. "Breed gives Eggs" {true,false} Replaces Default Mating, Gives an egg that must be hatched to get baby
 
