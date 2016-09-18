@@ -21,6 +21,8 @@ modified to increase it or speed.
 ![](http://i.imgur.com/h3GJk09.png)
 * Currently not used in game.. only a model. 
 * Nesting pen will hold chickens that can hold inventory of drops
+* Left Click: Captures Mob
+* Right Click: Releases Mob
 
 
 ***
