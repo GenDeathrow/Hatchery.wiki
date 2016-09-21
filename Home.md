@@ -19,18 +19,16 @@ modified to increase it or speed.
 
 ### Nesting Pen
 ![](http://i.imgur.com/h3GJk09.png)
-* Currently not used in game.. only a model. 
 * Nesting pen will hold chickens that can hold inventory of drops
-* Left Click: Captures Mob
-* Right Click: Releases Mob
-
-
+* Drops feathers, manure & every so often Hatchery Eggs based of the parent.
 ***
 
 ### Hatchery Egg
 * Hatchery eggs are dropped from chickens when they are mated. No longer will mating give you an instance chicken.
 * Option in config
 
+### Chicken Manure
+* Acts like bonemeal
 
 ***
 
