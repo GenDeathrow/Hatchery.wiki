@@ -4,6 +4,8 @@ Hatchery adds new meaning to chicken farming in Minecraft.  Hatchery adds in new
 **This mod is under Alpha**
 
 
+THIS WIKI IS JUST TEMPORARY AND WILL BE CLEAN UP EVENTUALLY
+
 ## Blocks & Items
 
 ### Egg Nest
