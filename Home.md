@@ -33,6 +33,11 @@ modified to increase it or speed.
 ### Chicken Manure
 * Acts like bonemeal
 
+
+### Fertilized Soil
+ * Fertilized Dirt
+ * Fertilized Farmland
+ * Cause random bonemeal updates.. increases growth time of crops and trees. 
 ***
 
 
