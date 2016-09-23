@@ -35,6 +35,7 @@ modified to increase it or speed.
 
 ### Chicken Manure
 * Acts like bonemeal
+* dropped by chickens in the nesting pen.
 
 
 ### Fertilized Soil
