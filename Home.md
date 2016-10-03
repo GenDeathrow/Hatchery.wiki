@@ -27,6 +27,7 @@ modified to increase it or speed.
 * Nesting pen will hold chickens that can hold inventory of drops
 * Drops feathers, manure & every so often Hatchery Eggs based of the parent.
 * Items can be piped/hoppered out of.
+* They will also capture drops from the chickens now. 
 
 ***
 
