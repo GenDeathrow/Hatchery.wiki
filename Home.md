@@ -26,6 +26,13 @@ modified to increase it or speed.
 * Items can be piped/hoppered out of.
 ***
 
+###Chicken Feeder
+![](http://i.imgur.com/COgVeBm.png)
+* Fill the feeder with seeds
+* The Feeder will increase the growth rate of baby chickens in a 4x4 block radius
+* The Feeder also increases slightly the drop rate of chickens 
+* Feeders have inventory support and will accept inputs.
+
 ### Hatchery Egg
 * Hatchery eggs are dropped from chickens when they are mated. No longer will mating give you an instance chicken.
 * Option in config
