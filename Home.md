@@ -8,6 +8,9 @@ THIS WIKI IS JUST TEMPORARY AND WILL BE CLEAN UP EVENTUALLY
 
 ## Blocks & Items
 
+
+***
+
 ### Egg Nest
 ![](http://i.imgur.com/KtQmlku.png)
 *  Egg Nest are used to hatch eggs dropped from chickens. 
@@ -24,6 +27,7 @@ modified to increase it or speed.
 * Nesting pen will hold chickens that can hold inventory of drops
 * Drops feathers, manure & every so often Hatchery Eggs based of the parent.
 * Items can be piped/hoppered out of.
+
 ***
 
 ###Chicken Feeder
@@ -32,6 +36,8 @@ modified to increase it or speed.
 * The Feeder will increase the growth rate of baby chickens in a 4x4 block radius
 * The Feeder also increases slightly the drop rate of chickens 
 * Feeders have inventory support and will accept inputs.
+
+***
 
 ### Hatchery Egg
 * Hatchery eggs are dropped from chickens when they are mated. No longer will mating give you an instance chicken.
@@ -45,15 +51,22 @@ modified to increase it or speed.
 * dropped by chickens in the nesting pen.
 
 
+***
+
+
 ### Fertilized Soil
  * Fertilized Dirt
  * Fertilized Farmland
  * Cause random bonemeal updates.. increases growth time of crops and trees. 
+
 ***
 
 
 ### Catching Net
 * Lets you grab passive mobs to move them to a new area.
+
+
+***
 
 ### Configs
 1. "Breeding gives Eggs" {true,false} Replaces Default Mating, Gives an egg that must be hatched to get baby
@@ -63,4 +76,5 @@ modified to increase it or speed.
 
  
  
+
 
