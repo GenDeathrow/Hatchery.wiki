@@ -63,8 +63,9 @@ modified to increase it or speed.
 ***
 
 
-### Catching Net
+### Animal Net
 * Lets you grab passive mobs to move them to a new area.
+* Animal Nets are needed to add chickens into the nesting pens. 
 
 
 ***
