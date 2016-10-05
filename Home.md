@@ -51,7 +51,8 @@ modified to increase it or speed.
 ### Chicken Manure
 * Acts like bonemeal
 * dropped by chickens in the nesting pen.
-
+* Used to craft Fertilized dirt
+* Possibly use to make liquid fertilizer to turn dirt/farmland into fertilized dirt
 
 ***
 
@@ -59,7 +60,8 @@ modified to increase it or speed.
 ### Fertilized Soil
  * Fertilized Dirt
  * Fertilized Farmland
- * Cause random bonemeal updates.. increases growth time of crops and trees. 
+ * Cause random bonemeal updates.. increases growth time of crops and trees.
+ * **(Possible Idea)**: Has a really small chance of returning to dirt.. use liquid fertilizer to re fertilize the dirt.
 
 ***
 
