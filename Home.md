@@ -19,10 +19,13 @@ modified to increase it or speed.
 ![](http://i.imgur.com/cS6kaQT.png)
 * Adding a redstone lamp acts as a heat lamp above the eggs. It will currently increase the speed of the egg hatching
 
-**...**
-**H.H**
-**HHH**
-**H = Hay Block**
+**Recipe**
+
+1. ...
+2. H.H
+3. HHH
+
+H = Hay Block
 
 
 
@@ -36,11 +39,13 @@ modified to increase it or speed.
 * They will also capture drops from the chickens now. 
 * Nesting Pens look in (N,W,S,E) for other pens, and will breed with chickens dropping eggs 100% of the time every 5 mins. 
 
-**W.W**
-**WNW**
-**WWW**
-**W = Wooden Planks**
-**N = Hatchery Nest**
+1. W.W
+2. WNW
+3. WWW
+
+W = Wooden Planks
+
+N = Hatchery Nest
 
 
 ***
@@ -53,12 +58,17 @@ modified to increase it or speed.
 * Feeders have inventory support and will accept inputs.
 * Feeders will eventually have a visual support for the amount of seeds inside the feeder
 
-**.I.**
-**SBS**
-**SSS**
-**I = Iron Ingot**
-**B = Iron Block**
-**S = Wooden Slabs**
+**Recipe**
+
+1. .I.
+2. SBS
+3. SSS
+
+I = Iron Ingot
+
+B = Iron Block
+
+S = Wooden Slabs
 
 ***
 
@@ -84,11 +94,15 @@ modified to increase it or speed.
  * Cause random bonemeal updates.. increases growth time of crops and trees.
  * **(Possible Idea)**: Has a really small chance of returning to dirt.. use liquid fertilizer to re fertilize the dirt.
 
-**MMM**
-**MDM**
-**MMM**
-**M = Chicken Manure**
-**D = Dirt**
+**Recipe**
+
+1. MMM
+2. MDM
+3. MMM
+
+M = Chicken Manure
+
+D = Dirt
 
 ***
 
@@ -97,11 +111,15 @@ modified to increase it or speed.
 * Lets you grab passive mobs to move them to a new area.
 * Animal Nets are needed to add chickens into the nesting pens. 
 
-**.SS**
-**SAA**
-**..A**
-**A = String**
-**S = Stick**
+**Recipe**
+
+1. .SS
+2. SAA
+3. ..A
+
+A = String
+
+S = Stick
 
 ***
 
