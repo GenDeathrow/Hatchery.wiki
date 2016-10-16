@@ -58,6 +58,9 @@ modified to increase it or speed.
 * Hatchery eggs are dropped from chickens when they are mated. No longer will mating give you an instance chicken.
 * Option in config
 
+Hatch eggs with pets!
+![](http://imgur.com/bu1CPnS.png)
+
 ***
 
 
