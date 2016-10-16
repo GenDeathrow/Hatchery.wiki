@@ -21,11 +21,7 @@ modified to increase it or speed.
 
 **Recipe**
 
-1. ...
-2. H.H
-3. HHH
-
-H = Hay Block
+![](http://imgur.com/BDDoSpP.png)
 
 
 
@@ -39,13 +35,7 @@ H = Hay Block
 * They will also capture drops from the chickens now. 
 * Nesting Pens look in (N,W,S,E) for other pens, and will breed with chickens dropping eggs 100% of the time every 5 mins. 
 
-1. W.W
-2. WNW
-3. WWW
-
-W = Wooden Planks
-
-N = Hatchery Nest
+![](http://imgur.com/eOs7SG0.png)
 
 
 ***
@@ -60,15 +50,7 @@ N = Hatchery Nest
 
 **Recipe**
 
-1. .I.
-2. SBS
-3. SSS
-
-I = Iron Ingot
-
-B = Iron Block
-
-S = Wooden Slabs
+![](http://imgur.com/nRerLwn.png)
 
 ***
 
@@ -96,13 +78,7 @@ S = Wooden Slabs
 
 **Recipe**
 
-1. MMM
-2. MDM
-3. MMM
-
-M = Chicken Manure
-
-D = Dirt
+![](http://imgur.com/030LiYU.png)
 
 ***
 
@@ -113,14 +89,7 @@ D = Dirt
 
 **Recipe**
 
-1. .SS
-2. SAA
-3. ..A
-
-A = String
-
-S = Stick
-
+![](http://imgur.com/d4v3npN.png)
 ***
 
 ### Configs
