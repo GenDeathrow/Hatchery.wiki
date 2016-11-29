@@ -99,10 +99,15 @@ Hatch eggs with pets!
 * Combine a block of Manure with a bucket of water for liquid fertilizer
 
 ### Fertilizer Sprayer
-* Fill sprayer from a liquid tank, or fertilizer placed in world. 
+* Fill sprayer from a liquid tank, or fertilizer liquid placed in world, or new crafting recipe. See below. 
 * Sprayer will convert dirt/farmland to fertilized dirt/farmland
 * Sprayer also will give bonemeal effects to plants (Works with Mystical Agriculture)  
 
+**Recipe**
+![](http://imgur.com/gzbqE9I.png)
+
+**Refill Recipe**
+![](http://imgur.com/WExiv3v.png)
 
 ### Configs
 1. "Breeding gives Eggs" {true,false} Replaces Default Mating, Gives an egg that must be hatched to get baby
