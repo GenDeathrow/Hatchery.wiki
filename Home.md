@@ -104,9 +104,11 @@ Hatch eggs with pets!
 * Sprayer also will give bonemeal effects to plants (Works with Mystical Agriculture)  
 
 **Recipe**
+
 ![](http://imgur.com/gzbqE9I.png)
 
 **Refill Recipe**
+
 ![](http://imgur.com/WExiv3v.png)
 
 ### Configs
