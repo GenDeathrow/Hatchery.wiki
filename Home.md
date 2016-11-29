@@ -70,6 +70,10 @@ Hatch eggs with pets!
 * Used to craft Fertilized dirt
 * Possibly use to make liquid fertilizer to turn dirt/farmland into fertilized dirt
 
+
+**Chicken Manure Block Recipe**
+
+![](http://imgur.com/oB9blpp.png)
 ***
 
 
