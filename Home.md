@@ -6,7 +6,6 @@ Hatchery adds new meaning to chicken farming in Minecraft.  Hatchery adds in new
 
 THIS WIKI IS JUST TEMPORARY AND WILL BE CLEAN UP EVENTUALLY
 
-[Link To all Images](http://imgur.com/nutii8X)
 
 ## Blocks & Items
 
@@ -52,6 +51,7 @@ modified to increase it or speed.
 * Feeders will eventually have a visual support for the amount of seeds inside the feeder
 
 
+[Link to the Fill leverls of the Feeders](http://imgur.com/nutii8X)
 
 **Recipe**
 
@@ -81,7 +81,6 @@ Hatch eggs with pets!
 ![](http://imgur.com/oB9blpp.png)
 ***
 
-
 ### Fertilized Soil
  * Fertilized Dirt
  * Fertilized Farmland
@@ -91,6 +90,25 @@ Hatch eggs with pets!
 **Recipe**
 
 ![](http://imgur.com/030LiYU.png)
+
+***
+
+### Nursery Monitor
+* Used to sort babys from adults
+* Can be used to go from an egg pen > baby pen > adult > your mouth.
+* One side has an Egg icon for Baby, other side is a feather for adult.
+
+**Adult Side:**
+
+![](http://imgur.com/KuFe7zp.png)
+
+**Baby Side:**
+
+![](http://imgur.com/KLteilo.png)
+
+**Recipe**
+
+![](http://imgur.com/6YGEmvM.png)
 
 ***
 
