@@ -1,10 +1,12 @@
 # Hatchery Mod
 Hatchery adds new meaning to chicken farming in Minecraft.  Hatchery adds in new Blocks, AI, and Items to aid payers in farming your own chickens.
 
-**This mod is under Alpha**
+**This mod is under beta**
 
 
 THIS WIKI IS JUST TEMPORARY AND WILL BE CLEAN UP EVENTUALLY
+
+[Link To all Images](http://imgur.com/nutii8X)
 
 ## Blocks & Items
 
@@ -43,10 +45,13 @@ modified to increase it or speed.
 ###Chicken Feeder
 ![](http://i.imgur.com/COgVeBm.png)
 * Fill the feeder with seeds
+* Feeder has a visual representation on when its full.
 * The Feeder will increase the growth rate of baby chickens in a 4x4 block radius
 * The Feeder also increases slightly the drop rate of chickens 
 * Feeders have inventory support and will accept inputs.
 * Feeders will eventually have a visual support for the amount of seeds inside the feeder
+
+
 
 **Recipe**
 
