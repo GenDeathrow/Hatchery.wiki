@@ -42,16 +42,13 @@ modified to increase it or speed.
 ***
 
 ###Chicken Feeder
-![](http://i.imgur.com/COgVeBm.png)
+![](http://imgur.com/nutii8X.png)
 * Fill the feeder with seeds
 * Feeder has a visual representation on when its full.
 * The Feeder will increase the growth rate of baby chickens in a 4x4 block radius
 * The Feeder also increases slightly the drop rate of chickens 
 * Feeders have inventory support and will accept inputs.
 * Feeders will eventually have a visual support for the amount of seeds inside the feeder
-
-
-[Link to the Fill leverls of the Feeders](http://imgur.com/nutii8X)
 
 **Recipe**
 
