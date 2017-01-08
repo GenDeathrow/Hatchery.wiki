@@ -34,7 +34,7 @@ modified to increase it or speed.
 * Drops feathers, manure & every so often Hatchery Eggs based of the parent.
 * Items can be piped/hoppered out of.
 * They will also capture drops from the chickens now. 
-* Nesting Pens look in (N,W,S,E) for other pens, and will breed with chickens dropping eggs 100% of the time every 5 mins. 
+* Nesting Pens look in (N,W,S,E) for other pens, and will breed with chickens dropping eggs 100% of the time every 7 mins. 
 
 ![](http://imgur.com/eOs7SG0.png)
 
