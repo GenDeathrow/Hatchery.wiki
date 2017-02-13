@@ -8,7 +8,7 @@ THIS WIKI IS JUST TEMPORARY AND WILL BE CLEAN UP EVENTUALLY
 
 ### What do we have
 1. [Blocks](https://github.com/GenDeathrow/Hatchery/wiki/Blocks)
-2. [https://github.com/GenDeathrow/Hatchery/wiki/Blocks](https://github.com/GenDeathrow/Hatchery/wiki/Items)Items
+2. [Items](https://github.com/GenDeathrow/Hatchery/wiki/Items)
 3. [Entities](https://github.com/GenDeathrow/Hatchery/wiki/Entities)
 
 
