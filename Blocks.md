@@ -1,1 +1,41 @@
-WIP
+### Egg Nest
+![](http://i.imgur.com/KtQmlku.png)
+*  Egg Nest are used to hatch eggs dropped from chickens. 
+*  Currently its a 100% chance to spawn chicken. But to add more realism there will be a survival chance that can be 
+modified to increase it or speed. 
+![](http://i.imgur.com/cS6kaQT.png)
+* Adding a redstone lamp acts as a heat lamp above the eggs. It will currently increase the speed of the egg hatching
+
+**Recipe**
+
+![](http://imgur.com/BDDoSpP.png)
+
+
+
+***
+
+### Nesting Pen
+![](http://i.imgur.com/h3GJk09.png)
+* Nesting pen will hold chickens that can hold inventory of drops
+* Drops feathers, manure & every so often Hatchery Eggs based of the parent.
+* Items can be piped/hoppered out of.
+* They will also capture drops from the chickens now. 
+* Nesting Pens look in (N,W,S,E) for other pens, and will breed with chickens dropping eggs 100% of the time every 7 mins. 
+
+![](http://imgur.com/eOs7SG0.png)
+
+
+***
+
+###Chicken Feeder
+![](http://imgur.com/nutii8X.png)
+* Fill the feeder with seeds
+* Feeder has a visual representation on when its full.
+* The Feeder will increase the growth rate of baby chickens in a 4x4 block radius
+* The Feeder also increases slightly the drop rate of chickens 
+* Feeders have inventory support and will accept inputs.
+* Feeders will eventually have a visual support for the amount of seeds inside the feeder
+
+**Recipe**
+
+![](http://imgur.com/nRerLwn.png)
