@@ -135,6 +135,18 @@ Hatch eggs with pets!
 
 ![](http://imgur.com/WExiv3v.png)
 
+
+##Entities
+
+### Rooster
+* Roosters are naturally found in the world (Will spawn any where normal chickens spawn)
+* Roosters are hostile to other roosters (Some roosters can just be mean)
+* Roosters have an inventory where you supply seeds. Which allow the rooster to Auto-breed.
+* Roosters will also protect its hens (WIP part)
+
+
+
+
 ### Configs
 1. "Breeding gives Eggs" {true,false} Replaces Default Mating, Gives an egg that must be hatched to get baby
 2.  "Can Throw Eggs" {true,false} Can turn off vanilla mechanic of throwing eggs to hatch chickens.
