@@ -39,3 +39,34 @@ modified to increase it or speed.
 **Recipe**
 
 ![](http://imgur.com/nRerLwn.png)
+
+### Fertilized Soil
+ * Fertilized Dirt
+ * Fertilized Farmland
+ * Cause random bonemeal updates.. increases growth time of crops and trees.
+ * **(Possible Idea)**: Has a really small chance of returning to dirt.. use liquid fertilizer to re fertilize the dirt.
+
+**Recipe**
+
+![](http://imgur.com/030LiYU.png)
+
+***
+
+### Nursery Monitor
+* Used to sort babys from adults
+* Can be used to go from an egg pen > baby pen > adult > your mouth.
+* One side has an Egg icon for Baby, other side is a feather for adult.
+
+**Adult Side:**
+
+![](http://imgur.com/KuFe7zp.png)
+
+**Baby Side:**
+
+![](http://imgur.com/KLteilo.png)
+
+**Recipe**
+
+![](http://imgur.com/6YGEmvM.png)
+
+***
