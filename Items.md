@@ -1,4 +1,14 @@
-### Hatchery Egg
+# List of Items:
+1. Hatchery Egg
+2. Chicken Manure
+3. Animal Net
+4. Fertilizer Sprayer
+
+
+***
+
+
+## Hatchery Egg
 * Hatchery eggs are dropped from chickens when they are mated. No longer will mating give you an instance chicken.
 * Option in config
 
@@ -8,7 +18,7 @@ Hatch eggs with pets!
 ***
 
 
-### Chicken Manure
+## Chicken Manure
 * Acts like bonemeal
 * dropped by chickens in the nesting pen.
 * Used to craft Fertilized dirt
@@ -20,7 +30,7 @@ Hatch eggs with pets!
 ![](http://imgur.com/oB9blpp.png)
 ***
 
-### Animal Net
+## Animal Net
 * Lets you grab passive mobs to move them to a new area.
 * Animal Nets are needed to add chickens into the nesting pens. 
 
@@ -29,10 +39,7 @@ Hatch eggs with pets!
 ![](http://imgur.com/d4v3npN.png)
 ***
 
-### Liquid Fertilizer
-* Combine a block of Manure with a bucket of water for liquid fertilizer
-
-### Fertilizer Sprayer
+## Fertilizer Sprayer
 * Fill sprayer from a liquid tank, or fertilizer liquid placed in world, or new crafting recipe. See below. 
 * Sprayer will convert dirt/farmland to fertilized dirt/farmland
 * Sprayer also will give bonemeal effects to plants (Works with Mystical Agriculture)  
