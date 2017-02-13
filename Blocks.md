@@ -1,10 +1,10 @@
 # List of Current Items:
-1. Egg Nest
-2. Nesting Pen
-3. Chicken Feeder
-4. Fertilized Soil/Farmland
-5. Nursery Monitor
-6. Liquid Fertilizer
+1. [Egg Nest](#egg-nest) 
+2. [Nesting Pen](#nesting-pen)
+3. [Chicken Feeder](#chicken-feeder)
+4. [Fertilized Soil/Farmland](#fertilized-soil)
+5. [Nursery Monitor](#nursery-monitor)
+6. [Liquid Fertilizer](#liquid-fertilizer)
 
 
 
