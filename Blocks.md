@@ -6,11 +6,9 @@
 5. [Nursery Monitor](#nursery-monitor)
 6. [Liquid Fertilizer](#liquid-fertilizer)
 
-
-
 ***
 
-### Egg Nest
+## Egg Nest
 ![](http://i.imgur.com/KtQmlku.png)
 *  Egg Nest are used to hatch eggs dropped from chickens. 
 *  Currently its a 100% chance to spawn chicken. But to add more realism there will be a survival chance that can be 
@@ -23,10 +21,9 @@ modified to increase it or speed.
 ![](http://imgur.com/BDDoSpP.png)
 
 
-
 ***
 
-### Nesting Pen
+## Nesting Pen
 ![](http://i.imgur.com/h3GJk09.png)
 * Nesting pen will hold chickens that can hold inventory of drops
 * Drops feathers, manure & every so often Hatchery Eggs based of the parent.
@@ -39,7 +36,7 @@ modified to increase it or speed.
 
 ***
 
-###Chicken Feeder
+##Chicken Feeder
 ![](http://imgur.com/nutii8X.png)
 * Fill the feeder with seeds
 * Feeder has a visual representation on when its full.
@@ -52,7 +49,11 @@ modified to increase it or speed.
 
 ![](http://imgur.com/nRerLwn.png)
 
-### Fertilized Soil
+
+***
+
+
+## Fertilized Soil
  * Fertilized Dirt
  * Fertilized Farmland
  * Cause random bonemeal updates.. increases growth time of crops and trees.
