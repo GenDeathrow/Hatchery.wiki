@@ -70,3 +70,6 @@ modified to increase it or speed.
 ![](http://imgur.com/6YGEmvM.png)
 
 ***
+
+### Liquid Fertilizer
+* Combine a block of Manure with a bucket of water for liquid fertilizer
