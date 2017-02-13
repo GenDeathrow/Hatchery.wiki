@@ -1,3 +1,15 @@
+# List of Current Items:
+1. Egg Nest
+2. Nesting Pen
+3. Chicken Feeder
+4. Fertilized Soil/Farmland
+5. Nursery Monitor
+6. Liquid Fertilizer
+
+
+
+***
+
 ### Egg Nest
 ![](http://i.imgur.com/KtQmlku.png)
 *  Egg Nest are used to hatch eggs dropped from chickens. 
