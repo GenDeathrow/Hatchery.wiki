@@ -1,8 +1,8 @@
 # List of Items:
-1. Hatchery Egg
-2. Chicken Manure
-3. Animal Net
-4. Fertilizer Sprayer
+1. [Hatchery Egg](#hatchery-egg)
+2. [Chicken Manure](#chicken-manure)
+3. [Animal Net](#animal-net)
+4. [Fertilizer Sprayer](#fertilizer-sprayer)
 
 
 ***
