@@ -14,7 +14,8 @@
 *  Currently its a 100% chance to spawn chicken. But to add more realism there will be a survival chance that can be 
 modified to increase it or speed. 
 ![](http://i.imgur.com/cS6kaQT.png)
-* Adding a redstone lamp acts as a heat lamp above the eggs. It will currently increase the speed of the egg hatching
+* Adding a redstone lamp acts as a heat lamp above the eggs. It will currently increase the speed of the egg hatching* 
+* Standing on the nest will allow eggs to hatch faster. 
 
 **Recipe**
 
