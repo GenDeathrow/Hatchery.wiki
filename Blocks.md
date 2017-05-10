@@ -5,6 +5,8 @@
 4. [Fertilized Soil/Farmland](#fertilized-soil)
 5. [Nursery Monitor](#nursery-monitor)
 6. [Liquid Fertilizer](#liquid-fertilizer)
+7. [Methane Digester Generator (WIP)](#generator)
+8. [Fertilizer Mixer (WIP)](#fertilizer-mixer)
 
 ***
 
@@ -96,3 +98,16 @@ modified to increase it or speed.
 * Combine a block of Manure with a bucket of water for liquid fertilizer
 
 ****[back to the top](#list-of-current-blocks)****
+
+
+
+### Methane Digester Generator (WIP)
+* Turns Liquid Fertilizer into RF. Buckets do not work yet. only pipes from other mods. WIP
+
+****[back to the top](#list-of-current-blocks)****
+
+### Fertilizer Mixer (WIP)
+* Add manure & Water ,and out comes Liquid Fertilizer. Buckets do work in the GUI but are currently buggy. WIP
+
+****[back to the top](#list-of-current-blocks)****
+
