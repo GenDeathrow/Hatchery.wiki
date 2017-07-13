@@ -7,6 +7,7 @@
 6. [Liquid Fertilizer](#liquid-fertilizer)
 7. [Methane Digester Generator (WIP)](#methane-digester-generator-wip)
 8. [Fertilizer Mixer (WIP)](#methane-digester-generator-wip)
+9. [Shredder (WIP)](#shredder-wip)
 
 ***
 
@@ -116,3 +117,5 @@ modified to increase it or speed.
 
 ****[back to the top](#list-of-current-blocks)****
 
+### Shredder (WIP)
+* Dropping feathers in or on this machine will shred the feathers into feather meal and feather fibers.
