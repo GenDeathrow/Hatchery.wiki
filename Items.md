@@ -3,7 +3,10 @@
 2. [Chicken Manure](#chicken-manure)
 3. [Animal Net](#animal-net)
 4. [Fertilizer Sprayer](#fertilizer-sprayer)
-
+5. [Feather Meal](#feather-meal)
+6. [Feather Fiber](#feather-fiber)
+7. [Plastic](#plastic)
+8. [Chicken Feed](#chicken-feed)
 
 ***
 
@@ -52,3 +55,16 @@ Hatch eggs with pets!
 
 ![](http://imgur.com/WExiv3v.png)
 
+## Feather Meal
+* Feather Meal can be combined with seeds to create chicken feed
+* Get feather meal from feathers placed in a shredder
+
+## Feather Fiber
+* Feather fibers can be used for multiple crafting, Currently used in a furnace to melt into plastics
+* Get feather fibers from feathers placed in a shredder
+ 
+## Plastic
+* Plastics are used in creating circuit boards used for machine upgrades.  
+
+## Chicken Feed
+* Chicken feed can be used in chicken feeders, its a way to double your food by combining seeds with feather meal. 
