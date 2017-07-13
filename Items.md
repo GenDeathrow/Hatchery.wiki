@@ -7,6 +7,8 @@
 6. [Feather Fiber](#feather-fiber)
 7. [Plastic](#plastic)
 8. [Chicken Feed](#chicken-feed)
+9. [Circuit Board](#circuit-board)
+9. [Machine Upgrades](#machine-upgrades)
 
 ***
 
@@ -68,3 +70,10 @@ Hatch eggs with pets!
 
 ## Chicken Feed
 * Chicken feed can be used in chicken feeders, its a way to double your food by combining seeds with feather meal. 
+
+
+## Circuit Board
+* Used to create machine upgrades
+
+## Machine Upgrades
+* Power upgrade increases rf/tick for the generator. Only upgrade atm.
