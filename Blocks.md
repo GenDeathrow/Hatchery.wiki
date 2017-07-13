@@ -106,6 +106,7 @@ modified to increase it or speed.
 
 ### Methane Digester Generator (WIP)
 * Turns Liquid Fertilizer into RF. Buckets do not work yet. only pipes from other mods. WIP
+* Methane Digester is the only block that currently has upgrades to increase the ticks per seconds.
 
 ****[back to the top](#list-of-current-blocks)****
 
@@ -114,8 +115,12 @@ modified to increase it or speed.
 
 ### Fertilizer Mixer (WIP)
 * Add manure & Water ,and out comes Liquid Fertilizer. Buckets do work in the GUI but are currently buggy. WIP
+* Mixer doesn't need power to mix, but works very slow with out power. 
 
 ****[back to the top](#list-of-current-blocks)****
 
 ### Shredder (WIP)
 * Dropping feathers in or on this machine will shred the feathers into feather meal and feather fibers.
+* This block will eventually have (CraftTweaker/MineTweaker) support
+
+****[back to the top](#list-of-current-blocks)****
