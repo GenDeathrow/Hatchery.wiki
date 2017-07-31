@@ -22,9 +22,9 @@ modified to increase it or speed.
 
 **Recipe**
 
-<x, x, x>
-<H, x, H>
-<x, H, x>
+* <x, x, x>
+* <H, x, H>
+* <x, H, x>
 
 H = Hay Block
 x = blank
