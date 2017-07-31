@@ -22,11 +22,11 @@ modified to increase it or speed.
 
 **Recipe**
 
-* <x, x, x>
-* <H, x, H>
-* <x, H, x>
+<x, x, x> <br>
+<H, x, H> <br>
+<x, H, x> <br>
 
-H = Hay Block
+H = Hay Block <br>
 x = blank
 
 ****[back to the top](#list-of-current-blocks)****
