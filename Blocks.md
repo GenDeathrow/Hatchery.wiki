@@ -22,7 +22,12 @@ modified to increase it or speed.
 
 **Recipe**
 
-![](http://imgur.com/BDDoSpP.png)
+<x, x, x>
+<H, x, H>
+<x, H, x>
+
+H = Hay Block
+x = blank
 
 ****[back to the top](#list-of-current-blocks)****
 
