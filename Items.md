@@ -38,7 +38,8 @@ Hatch eggs with pets!
 
 ## Animal Net
 * Lets you grab passive mobs to move them to a new area.
-* Animal Nets are needed to add chickens into the nesting pens. 
+* Animal Nets are needed to add chickens into the nesting pens.
+* Now stack-able up to 16 when empty 
 
 **Recipe**
 
@@ -65,6 +66,13 @@ Hatch eggs with pets!
 ## Feather Fiber
 * Feather fibers can be used for multiple crafting, Currently used in a furnace to melt into plastics
 * Get feather fibers from feathers placed in a shredder
+
+## Feather Pulp
+* Pulp is currently use to make paper in a furnace
+
+## Feather Fiber Pads
+* Fiber Pads can be crafted into Wool
+* Other recipes will be coming. 
  
 ## Plastic
 * Plastics are used in creating circuit boards used for machine upgrades.  
