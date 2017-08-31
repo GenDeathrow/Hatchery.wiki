@@ -105,6 +105,6 @@ Hatch eggs with pets!
 ***
 
 ## Lucky Eggs
-* When open will give you loot.. configurable in lootegg.json
+* When opened will give you loot.. configurable in lootegg.json
 
 ***
