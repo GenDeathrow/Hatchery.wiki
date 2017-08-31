@@ -8,7 +8,8 @@
 7. [Plastic](#plastic)
 8. [Chicken Feed](#chicken-feed)
 9. [Circuit Board](#circuit-board)
-9. [Machine Upgrades](#machine-upgrades)
+10. [Machine Upgrades](#machine-upgrades)
+11. [Lucky Eggs](#lucky-eggs)
 
 ***
 
@@ -77,3 +78,6 @@ Hatch eggs with pets!
 
 ## Machine Upgrades
 * Power upgrade increases rf/tick for the generator. Only upgrade atm.
+
+## Lucky Eggs
+* When open will give you loot.. configurable in lootegg.json
