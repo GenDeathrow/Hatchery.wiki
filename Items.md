@@ -59,33 +59,52 @@ Hatch eggs with pets!
 
 ![](http://imgur.com/WExiv3v.png)
 
+***
+
 ## Feather Meal
 * Feather Meal can be combined with seeds to create chicken feed
 * Get feather meal from feathers placed in a shredder
+
+***
 
 ## Feather Fiber
 * Feather fibers can be used for multiple crafting, Currently used in a furnace to melt into plastics
 * Get feather fibers from feathers placed in a shredder
 
+***
+
 ## Feather Pulp
 * Pulp is currently use to make paper in a furnace
+
+***
 
 ## Feather Fiber Pads
 * Fiber Pads can be crafted into Wool
 * Other recipes will be coming. 
  
+***
+
 ## Plastic
 * Plastics are used in creating circuit boards used for machine upgrades.  
+
+***
 
 ## Chicken Feed
 * Chicken feed can be used in chicken feeders, its a way to double your food by combining seeds with feather meal. 
 
+***
 
 ## Circuit Board
 * Used to create machine upgrades
 
+***
+
 ## Machine Upgrades
 * Power upgrade increases rf/tick for the generator. Only upgrade atm.
 
+***
+
 ## Lucky Eggs
 * When open will give you loot.. configurable in lootegg.json
+
+***
