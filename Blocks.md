@@ -5,9 +5,10 @@
 4. [Fertilized Soil/Farmland](#fertilized-soil)
 5. [Nursery Monitor](#nursery-monitor)
 6. [Liquid Fertilizer](#liquid-fertilizer)
-7. [Methane Digester Generator (WIP)](#methane-digester-generator-wip)
-8. [Fertilizer Mixer (WIP)](#methane-digester-generator-wip)
-9. [Shredder (WIP)](#shredder-wip)
+7. [Methane Digester Generator](#methane-digester-generator-wip)
+8. [Fertilizer Mixer](#methane-digester-generator-wip)
+9. [Shredder](#shredder-wip)
+10. [Lucky Egg Machine](#lucky-egg-machine)
 
 ***
 
@@ -127,5 +128,12 @@ x = blank
 ### Shredder (WIP)
 * Dropping feathers in or on this machine will shred the feathers into feather meal and feather fibers.
 * This block will eventually have (CraftTweaker/MineTweaker) support
+
+****[back to the top](#list-of-current-blocks)****
+
+### Lucky Egg Machine
+* Feeding the lucky egg machine plastic and eggs, than supplying it power will produce lucky eggs.
+* This new machine is likely to change slightly into a coin operated machine.. feeding it gold nuggets/ coins...
+* Lucky Eggs will give your prizes when you open them. (right clicking)
 
 ****[back to the top](#list-of-current-blocks)****
