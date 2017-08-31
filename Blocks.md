@@ -126,11 +126,17 @@ x = blank
 ****[back to the top](#list-of-current-blocks)****
 
 
+***
+
+
 ### Shredder (WIP)
 * Dropping feathers in or on this machine will shred the feathers into feather meal and feather fibers.
 * This block will eventually have (CraftTweaker/MineTweaker) support
 
 ****[back to the top](#list-of-current-blocks)****
+
+
+***
 
 ### Lucky Egg Machine
 * Feeding the lucky egg machine plastic and eggs, than supplying it power will produce lucky eggs.
@@ -138,3 +144,5 @@ x = blank
 * Lucky Eggs will give your prizes when you open them. (right clicking)
 
 ****[back to the top](#list-of-current-blocks)****
+
+***
