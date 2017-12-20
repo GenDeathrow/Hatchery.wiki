@@ -10,6 +10,7 @@
 9. [Circuit Board](#circuit-board)
 10. [Machine Upgrades](#machine-upgrades)
 11. [Lucky Eggs](#lucky-eggs)
+12. [Fiber Pads](#fiber-pads)
 
 ***
 
@@ -106,5 +107,10 @@ Hatch eggs with pets!
 
 ## Lucky Eggs
 * When opened will give you loot.. configurable in lootegg.json
+
+***
+
+## Fiber Pads
+* Fiber Pads are made from feather fibers. And will craft into wool.
 
 ***
