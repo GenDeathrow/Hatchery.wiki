@@ -56,6 +56,7 @@ Hatch eggs with pets!
 
 ![](http://imgur.com/gzbqE9I.png)
 
+*As of 1.12 the refill recipe is no longer used.*
 **Refill Recipe**
 
 ![](http://imgur.com/WExiv3v.png)
